@@ -47,7 +47,7 @@ tox-uv = [
     {include-group = "tox"},
     "tox-uv-bare"
 ]
-docs = ["sphinx", "sphinx-argparse"]
+docs = ["sphinx; python_version>'3.12'", "sphinx-argparse; python_version>'3.12'"]
 dev = [
     "rinohtype",
     {include-group = "docs"},
